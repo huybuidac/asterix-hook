@@ -18,3 +18,16 @@
 
 # Hardhat coverage reports
 /coverage
+
+
+# Foundry output
+/out
+
+# Forge output
+/cache
+
+broadcast
+
+ignition/deployments
+
+DEPLOYMENT_GUIDE.md
